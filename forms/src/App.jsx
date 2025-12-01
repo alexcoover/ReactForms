@@ -1,6 +1,6 @@
 import RestaurantsContainer from "./components/RestaurantsContainer";
 import AddRestaurant from "./components/addRestaurant";
-import { data } from "./data/data.js";
+import { data } from "../../api/server/data";
 import { useState } from "react";
 import "./App.css";
 
